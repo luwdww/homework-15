@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Lesson 15</title>
+</head>
+<body class="font-[Epilogue] text-neutral-700 bg-white lg:w-[1280px] mx-auto">
+
+  <header class="flex items-center justify-between py-6 px-5 lg:py-[25px] lg:px-[50px] lg:gap-[55px]">
+    <span class="font-bold text-[18px] lg:text-[20px]">Logo</span>
+    <div class="flex gap-5 lg:gap-[55px] text-[15px] lg:text-[17px]">
+      <span>About</span>
+      <span>Work</span>
+      <span>Contact</span>
+    </div>
+  </header>
+
+  <section class="bg-pink-100 flex flex-col items-center gap-8 py-12 px-6 
+                  lg:flex-row lg:gap-[70px] lg:justify-center lg:py-[120px] lg:px-[250px]">
+    <div class="w-[150px] lg:w-[195px]">
+      <figure class="text-center lg:text-left">
+        <img src="imgs/cesar.svg" alt="Cesar" class="border border-black mx-auto lg:mx-0">
+        <figcaption class="pt-5">
+          <span class="font-bold underline">Pablo Designero</span>
+          <p class="text-sm lg:text-base">Designer & Unicorn Trainer</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="w-full lg:w-[515px]">
+      <span class="font-bold">Bio:</span>
+      <p class="text-sm lg:text-base mt-2">
+        Father of 3 humans, 5 unicorns & 2 dogs, I design since I can remember it. 
+        I often get asked where I get my inspiration from: in everyday’s lil’ details. 
+        And sometimes in leftover food I find in my beard.
+      </p>
+    </div>
+  </section>
+
+  <div class="px-6 py-12 flex flex-col gap-5 lg:w-[880px] lg:py-[120px] lg:mx-auto lg:gap-[6px]">
+    <h2 class="text-[15px] leading-6 font-medium lg:text-xl lg:pb-[60px]">
+      When I was 5, I got adbucted by a unicorn family. When they returned me to earth, I joined a designer school. But, fo’ real, what I learned with my kidnaptive family really gave an edge to my creative language.
+    </h2>
+    <p class="text-sm lg:text-base font-semibold text-white bg-teal-600 px-3 py-2 lg:pt-[6px] rounded">
+      Being a human is way too complicated. Time to be a unicorn.
+    </p>
+    <p class="text-sm lg:text-base">
+      Try it and you’ll see. Then your Figma files are just gonna fly in color, glitter, interactions and autolayout.
+    </p>
+    <p class="text-sm lg:text-base font-semibold text-white bg-teal-600 px-3 py-2 lg:pt-[6px] rounded">
+      Also, grow a beard. Check my bio if that is not clear.
+    </p>
+    <p class="text-sm lg:text-base">
+      Available for projects, from Monday to Tuesday, mainy between 14 and 16. (Unless there is a unicorn race on TV - DUH -in that case, come back another day).
+    </p>
+    <p class="text-sm lg:text-base">
+      Projects include RocknRoll covers, furniture refurbishing, Unicorn potty training and more.
+    </p>
+  </div>
+
+  <footer class="px-6 pb-12 lg:px-[100px] lg:pb-[60px]">
+    <hr class="border-t border-neutral-300 my-10">
+    <section class="flex flex-col gap-10 lg:flex-row lg:pt-[70px] lg:gap-[190px]">
+      <div class="max-w-full lg:w-[360px]">
+        <h2 class="font-semibold text-[22px] pb-5 lg:text-[32px] lg:pb-[40px]">
+          Let’s work together
+        </h2>
+        <p class="text-sm lg:text-base">
+          This is a template Figma file, turned into code using Anima. Learn more at AnimaApp.com This is a template Figma file, turned into code using Anima. Learn more at AnimaApp.com
+        </p>
+        <ul class="flex gap-4 pt-6 lg:gap-[13px]">
+          <li><img src="imgs/discord.svg" alt="discord" class="w-6 h-6"></li>
+          <li><img src="imgs/facebook.svg" alt="facebook" class="w-6 h-6"></li>
+          <li><img src="imgs/dribbble.svg" alt="dribbble" class="w-6 h-6"></li>
+          <li><img src="imgs/nstagram.svg" alt="instagram" class="w-6 h-6"></li>
+          <li><img src="imgs/behance.svg" alt="behance" class="w-6 h-6"></li>
+        </ul>
+      </div>
+
+      <form class="flex flex-col gap-4 w-full lg:gap-[20px]">
+        <label for="name" class="text-sm lg:ml-[30px]">Name</label>
+        <input id="name" type="text" class="border border-neutral-400 p-2 rounded">
+
+        <label for="email" class="text-sm lg:ml-[30px]">Email</label>
+        <input id="email" type="email" class="border border-neutral-400 p-2 rounded">
+
+        <label for="message" class="text-sm lg:ml-[30px]">Type your message here</label>
+        <textarea id="message" rows="4" class="border border-neutral-400 p-2 rounded"></textarea>
+
+        <button class="bg-neutral-700 text-white py-3 rounded mt-4 lg:w-[235px] lg:h-[80px]">
+          Submit
+        </button>
+      </form>
+    </section>
+  </footer>
+</body>
+</html>
